@@ -1,0 +1,20 @@
+! Title: Yougen PS5 Update Firewall
+! Version: 1.1
+! Format: AdGuard DNS Filter
+! Purpose: Block PS5 firmware and PS5/PS4 game updates
+
+! PS5 System Firmware
+/^d[a-z]{2}01\.ps5\.update\.playstation\.net$/
+||update.playstation.net.edgesuite.net^
+||a01.cdn.update.playstation.org.edgesuite.net^
+||al02.cdn.update.playstation.net^
+
+! PS5 Game Updates
+||sgst.prod.dl.playstation.net^
+||gst.prod.dl.playstation.net^
+||sgst.prod.dl.playstation.net.edgesuite.net^
+||gst.prod.dl.playstation.net.edgesuite.net^
+
+! PS4 Game Updates
+||gs-sec.ww.np.dl.playstation.net^
+||gs2.ww.prod.dl.playstation.net^
